@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Подключите локальные файлы после добавления в public/fonts:
+@font-face { font-family: 'HeadingFont'; src: url('/fonts/heading.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'BodyFont'; src: url('/fonts/body.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'AccentFont'; src: url('/fonts/accent.woff2') format('woff2'); font-display: swap; }
+*/
+
+body {
+  background: radial-gradient(circle at 10% 10%, #fff9f2, #f7f1e8 40%, #f1dde1);
+  color: #2a1f1a;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
