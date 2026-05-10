@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@font-face {font-family:'AnnyHeading';src:local('Georgia');}
+body{background:radial-gradient(circle at 10% 10%,#fff9f2,#f7f1e8 40%,#f1dde1);color:#2a1f1a;font-family:Inter,system-ui,sans-serif;}
+h1,h2,h3{font-family:AnnyHeading, 'Playfair Display', Georgia, serif;}
